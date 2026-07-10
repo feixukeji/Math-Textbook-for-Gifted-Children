@@ -1,0 +1,68 @@
+project:
+  type: book
+
+lang: zh
+
+book:
+  title: 从零开始建宇宙
+  subtitle: 天才的数学积木书
+  output-file: 从零开始建宇宙：天才的数学积木书
+  author: Xulei Sun
+  date: 2026-04-14
+  chapters:
+    - index.md
+    - 1 对与错的游戏 —— 思考的绝对准绳.md
+    - 2 万物的分类与打包 —— 创造世界的容器.md
+    - 3 造出数字 —— 从零到无限的阶梯.md
+    - 4 抽象的骨架 —— 抽离运算的灵魂.md
+    - 5 完美的直线 —— 直面连续统的深渊.md
+    - 6 距离与形态 —— 奇异的拓扑魔法.md
+    - 7 超越的造物 —— 填满缝隙的无限之舞.md
+    - 8 多维的平直宇宙 —— 阵列与对偶的代数.md
+    - 9 变化的魔法 —— 驯服无穷小的野兽.md
+    - 10 弯曲的宇宙与边界 —— 斯托克斯的终极和弦.md
+
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: scrreprt
+    from: markdown+hard_line_breaks
+    papersize: a4
+    geometry:
+      - top=2.5cm
+      - bottom=2.5cm
+      - left=2.5cm
+      - right=2.5cm
+      - includefoot
+      - footskip=1cm
+    fontsize: 14pt
+    linestretch: 1.1
+    toc: true
+    number-sections: true
+    colorlinks: true
+    mainfont: Times New Roman
+    CJKmainfont: Source Han Serif SC
+    include-in-header: 
+      text: |
+        \usepackage{unicode-math}
+        \setmathfont{TeX Gyre Termes Math}
+
+        \addtokomafont{disposition}{\rmfamily}
+
+        \titlehead{\vspace*{5.5cm}}
+        \setkomafont{subtitle}{\Large}
+
+        \DeclareTOCStyleEntry[beforeskip=0.8pt]{section}{section}
+
+        \renewcommand{\labelitemii}{$\circ$} 
+        \renewcommand{\labelitemiii}{$\diamond$}
+
+        \usepackage{enumitem}
+        \setlist[1]{leftmargin=1.25em}
+        \setlist[2]{leftmargin=1.25em}
+        \setlist[3]{leftmargin=1.25em}
+
+        \usepackage{draftwatermark}
+        \SetWatermarkText{Xulei Sun}
+        \SetWatermarkScale{0.8}
+        \SetWatermarkColor[gray]{0.9}
