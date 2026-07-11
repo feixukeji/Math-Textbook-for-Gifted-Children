@@ -5,10 +5,10 @@ lang: zh
 
 book:
   title: 从零开始建宇宙
-  subtitle: 天才的数学积木书
-  output-file: 从零开始建宇宙：天才的数学积木书
+  subtitle: 少年数学家的积木书
+  output-file: 从零开始建宇宙：少年数学家的积木书
   author: Xulei Sun
-  date: 2026-04-14
+  date: 2026-07-10
   chapters:
     - index.md
     - 1 对与错的游戏 —— 思考的绝对准绳.md
@@ -52,7 +52,8 @@ format:
         \titlehead{\vspace*{5.5cm}}
         \setkomafont{subtitle}{\Large}
 
-        \DeclareTOCStyleEntry[beforeskip=0.8pt]{section}{section}
+        \DeclareTOCStyleEntry[beforeskip=32pt]{chapter}{chapter}
+        \DeclareTOCStyleEntry[beforeskip=1.6pt]{section}{section}
 
         \renewcommand{\labelitemii}{$\circ$} 
         \renewcommand{\labelitemiii}{$\diamond$}
